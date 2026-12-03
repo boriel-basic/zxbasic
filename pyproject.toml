@@ -47,7 +47,7 @@ pytest-cov = "*"
 ruff = "*"
 mypy = "^1.8.0"
 pytest-xdist = "*"
-setuptools = ">=83.0.0,<84.0.0"
+setuptools = ">=84.1.0,<85.0.0"
 
 [build-system]
 requires = ["poetry-core>=2.4.1"]
